@@ -13,7 +13,7 @@ namespace ExaminationSystem.Question
         public Answer CorrectAnswer;
         #endregion
 
-        #region Constructors
+        #region Constructor
         public QuestionBase(string header, string body, double mark, Answer[] answers, Answer correct)
         {
             Header = header;
@@ -24,7 +24,7 @@ namespace ExaminationSystem.Question
         }
         #endregion
 
-        #region Methods
+        #region Method
         public abstract void ShowQuestion();
         public bool CheckAnswer(int userInput)
         {

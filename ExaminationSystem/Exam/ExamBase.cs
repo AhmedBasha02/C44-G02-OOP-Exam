@@ -12,7 +12,7 @@ namespace ExaminationSystem.Exam
         public QuestionBase[] Questions;
         #endregion
 
-        #region Constrcutors
+        #region Constrcutor
         public ExamBase(int time, int numberOfQuestions, string? examType)
         {
             Time = time;
@@ -22,7 +22,7 @@ namespace ExaminationSystem.Exam
         }
         #endregion
 
-        #region Methods
+        #region Method
         public abstract void ShowExam();
 
         protected void DisplayExam()

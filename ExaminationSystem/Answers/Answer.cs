@@ -8,7 +8,7 @@
         public string AnswerText;
         #endregion
 
-        #region Constructors
+        #region Constructor
         public Answer(int id, string text)
         {
             AnswerId = id;
@@ -16,7 +16,7 @@
         }
         #endregion
 
-        #region Methods
+        #region Method
         public override string ToString()
         {
             return $"[{AnswerId}] {AnswerText}";

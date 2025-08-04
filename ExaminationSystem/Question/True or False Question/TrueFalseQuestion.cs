@@ -5,14 +5,14 @@ namespace ExaminationSystem.Question.True_or_False_Question
     public class TrueFalseQuestion : QuestionBase
     {
 
-        #region Constructors
+        #region Constructor
         public TrueFalseQuestion(string header, string body, double mark, Answer[] answers, Answer correct)
        : base(header, body, mark, answers, correct) { }
         #endregion
 
 
 
-        #region Methods
+        #region Method
         public override void ShowQuestion()
         {
             Console.WriteLine($"\n{Header}: {Body} ({Mark} Marks)");

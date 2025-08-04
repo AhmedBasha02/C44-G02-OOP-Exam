@@ -7,7 +7,7 @@
         public string Name;
         #endregion
 
-        #region Constrcutors
+        #region Constrcutor
         public Studentt(int id, string name)
         {
             StudentId = id;
@@ -15,7 +15,7 @@
         }
         #endregion
 
-        #region Methods
+        #region Method
         public static Studentt CreateStudent()
         {
             string? studentName;

@@ -9,7 +9,7 @@ namespace ExaminationSystem.Exam.ExamBuilder
 {
     public static class ExamBuilderr
     {
-        #region Methods
+        #region Method
         public static ExamBase CreateExam()
         {
             int examType;

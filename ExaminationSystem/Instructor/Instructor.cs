@@ -10,7 +10,7 @@ namespace ExaminationSystem.Instructor
         public Subjectt[]? Subjects;
         #endregion
 
-        #region Constructors
+        #region Constructor
         public Instructorr(int id, string name)
         {
             Id = id;
@@ -18,7 +18,7 @@ namespace ExaminationSystem.Instructor
         }
         #endregion
 
-        #region Methods
+        #region Method
         public void SetSubjects(Subjectt[] subjectArray)
         {
             Subjects = subjectArray;

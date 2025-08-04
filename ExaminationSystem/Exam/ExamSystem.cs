@@ -13,7 +13,7 @@ namespace ExaminationSystem.Exam
         private int subjectCount;
         #endregion
 
-        #region Methods
+        #region Method
         public void Run()
         {
             CreateInstructorAndSubjects();
