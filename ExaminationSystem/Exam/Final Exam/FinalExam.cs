@@ -4,13 +4,13 @@
     {
 
 
-        #region Constructors
+        #region Constructor
         public FinalExam(int time, int numberOfQuestions, string? examType) : base(time, numberOfQuestions, examType)
         {
         }
         #endregion
 
-        #region Methods
+        #region Method
         public override void ShowExam()
         {
             DisplayExam();

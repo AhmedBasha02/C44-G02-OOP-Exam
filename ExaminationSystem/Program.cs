@@ -10,6 +10,7 @@ namespace ExaminationSystem
 
             ExamSystem system = new ExamSystem();
             system.Run();
+            
 
         }
     }

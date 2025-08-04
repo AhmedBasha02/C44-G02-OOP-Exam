@@ -11,7 +11,7 @@ namespace ExaminationSystem.Subject
         public ExamBase SubjectExam;
         #endregion
 
-        #region Constructors
+        #region Constructor
         public Subjectt(int id, string name, ExamBase exam)
         {
             SubjectId = id;
@@ -20,7 +20,7 @@ namespace ExaminationSystem.Subject
         }
         #endregion
 
-        #region Methods
+        #region Method
         public void StartExam()
         {
             SubjectExam.ShowExam();
